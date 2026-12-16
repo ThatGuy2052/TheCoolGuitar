@@ -3906,7 +3906,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "Arduino_Nano_Every"
+		(property "Value" "Arduino_Pro_Micro"
 			(at 87.2333 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
